@@ -1,0 +1,125 @@
+
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2023,
+      "price": 180000,
+      "fuel": "Essence",
+      "transmission": "Automatique",
+      "description": "Berline confortable et economique."
+    },
+    {
+      "id": 2,
+      "brand": "Dacia",
+      "model": "Logan",
+      "year": 2022,
+      "price": 95000,
+      "fuel": "Diesel",
+      "transmission": "Manuelle",
+      "description": "Berline pratique pour la ville."
+    },
+    {
+      "id": 3,
+      "brand": "Renault",
+      "model": "Clio",
+      "year": 2024,
+      "price": 160000,
+      "fuel": "Essence",
+      "transmission": "Manuelle",
+      "description": "Citadine moderne et confortable."
+    },
+    {
+      "id": 4,
+      "brand": "Peugeot",
+      "model": "208",
+      "year": 2023,
+      "price": 170000,
+      "fuel": "Diesel",
+      "transmission": "Manuelle",
+      "description": "Citadine elegante et economique."
+    },
+    {
+      "id": 5,
+      "brand": "Volkswagen",
+      "model": "Golf 8",
+      "year": 2023,
+      "price": 250000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "Compacte polyvalente."
+    },
+    {
+      "id": 6,
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year": 2024,
+      "price": 290000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "SUV spacieux et moderne."
+    },
+    {
+      "id": 7,
+      "brand": "Kia",
+      "model": "Sportage",
+      "year": 2022,
+      "price": 260000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "SUV confortable."
+    },
+    {
+      "id": 8,
+      "brand": "BMW",
+      "model": "Serie 3",
+      "year": 2023,
+      "price": 390000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "Berline sportive et elegante."
+    },
+    {
+      "id": 9,
+      "brand": "Mercedes",
+      "model": "Classe C",
+      "year": 2024,
+      "price": 430000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "Berline premium."
+    },
+    {
+      "id": 10,
+      "brand": "Audi",
+      "model": "A3",
+      "year": 2023,
+      "price": 310000,
+      "fuel": "Essence",
+      "transmission": "Automatique",
+      "description": "Compacte premium."
+    },
+    {
+      "id": 11,
+      "brand": "Ford",
+      "model": "Focus",
+      "year": 2022,
+      "price": 150000,
+      "fuel": "Diesel",
+      "transmission": "Manuelle",
+      "description": "Compacte polyvalente."
+    },
+    {
+      "id": 12,
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": 2024,
+      "price": 280000,
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "description": "SUV familial."
+    }
+  ]
+}
